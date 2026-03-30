@@ -1,0 +1,35 @@
+.isinya {
+  background-color: #f0f0f0;
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  border-radius: 10px;
+  margin: auto;
+  padding: 20px;
+}
+.navbar {
+  background-color: #b7aeae;
+  margin-bottom: 50px;
+}
+.container{
+  flex: start;
+  width: 70%;
+  text-align: left;
+}
+.cards {
+  flex: end;
+  width: 30%;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+button {
+  background-color: #007bff;
+  color: white;
+  gap: 10px;
+  margin: auto;
+  border-radius: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
